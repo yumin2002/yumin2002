@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 🎓 CS & Economics @ University of Michigan
 💻 Software Engineer | AI Software Engineer
-🌱 Exploring Open Source | Interested in scalable web apps & optimization
+🌱 Exploring Open Source
 
 LinkedIn(https://www.linkedin.com/in/yuhan-m-a49368232/)
 [![An image of @yumin2002's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/yumin2002)](https://holopin.io/@yumin2002)
